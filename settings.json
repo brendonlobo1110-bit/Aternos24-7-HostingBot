@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "MinecraftserverNF345.aternos.me",
-    "port": 51356,
+    "ip": "PixelPlains-sV3G.aternos.me",
+    "port": 61472,
     "version": "1.21.3",
     "try-creative": false
   },
